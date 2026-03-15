@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Daddy J's Food Services</title>
+    <meta
+      name="description"
+      content="Contact Daddy J's Food Services to start planning your event."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="brand">
+          <span class="brand-mark">Daddy J's</span>
+          <span class="brand-tagline">Food Services</span>
+        </a>
+        <button
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        >
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+        <nav class="main-nav" id="main-nav">
+          <ul class="nav-list">
+            <li><a href="home.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="service.html" class="nav-link">Service</a></li>
+            <li><a href="menu.html" class="nav-link">Menu</a></li>
+            <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+            <li><a href="testimonials.html" class="nav-link">Testimonials</a></li>
+            <li><a href="contact.html" class="nav-link nav-cta-link">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="contact" class="section contact-section">
+        <div class="container contact-grid">
+          <div class="contact-info">
+            <h2>Let&apos;s Plan Your Event</h2>
+            <p>
+              Share a few details about your event and we&apos;ll follow up with a
+              custom menu and quote.
+            </p>
+            <ul class="contact-details">
+              <li><strong>Phone:</strong> 0919-203-2820</li>
+              <li><strong>Email:</strong> daddyjsfoodservices@gmail.com</li>
+              <li><strong>Address:</strong> Mamatid, City of Cabuyao, Laguna</li>
+            </ul>
+            <p class="section-note">
+              Please allow one business day for responses. For urgent requests,
+              call us directly.
+            </p>
+          </div>
+          <div class="contact-form-wrapper">
+            <form id="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="name">Name *</label>
+                  <input type="text" id="name" name="name" required />
+                </div>
+                <div class="form-field">
+                  <label for="email">Email *</label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    inputmode="email"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="phone">Phone</label>
+                  <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    inputmode="tel"
+                    placeholder="Optional but helpful"
+                  />
+                </div>
+                <div class="form-field">
+                  <label for="event-date">Event Date *</label>
+                  <input type="date" id="event-date" name="event-date" required />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="guests">Guest Count *</label>
+                  <input
+                    type="number"
+                    id="guests"
+                    name="guests"
+                    min="1"
+                    step="1"
+                    required
+                  />
+                </div>
+                <div class="form-field">
+                  <label for="event-type">Event Type *</label>
+                  <select id="event-type" name="event-type" required>
+                    <option value="">Select an option</option>
+                    <option value="wedding">Wedding</option>
+                    <option value="corporate">Corporate Event</option>
+                    <option value="private">Private Party</option>
+                    <option value="birthday">Birthday</option>
+                    <option value="other">Other</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="message">Event Details *</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="4"
+                  placeholder="Tell us about your event, menu ideas, and any dietary needs."
+                  required
+                ></textarea>
+              </div>
+
+              <p class="form-hint">Fields marked with * are required.</p>
+
+              <button type="submit" class="btn btn-primary">
+                Submit Inquiry
+              </button>
+              <p id="form-status" class="form-status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>&copy; <span id="footer-year"></span> Daddy J's Food Services. All rights reserved.</p>
+        <ul class="footer-links">
+          <li><a href="service.html">Services</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
+
+
